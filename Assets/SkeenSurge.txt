@@ -1,0 +1,32 @@
+===============================================================================
+                                24 BIT GAMES 
+===============================================================================
+Candidate: Magda Liezel Goosen
+Project: SkeenSurge (Advanced Enemy Mechanics Showcase)
+===============================================================================
+
+-------------------------------------------------------------------------------
+1. ARCHITECTURAL HIGHLIGHTS & AI SYSTEMS
+-------------------------------------------------------------------------------
+* MONSTER PREFAB ARCHITECTURE: Fully engineered a modularized, production-ready monster template matrix 
+  ('_MONSTER_PREFABS') to securely handle complex asset varieties including Bear, Skeleton, Vampire, 
+  and Warrok classes without duplicate asset leakage.
+
+* RELENTLESS TARGET PURSUIT: Implemented highly aggressive, continuous-tracking AI engines ('EnemyAI.cs'). 
+  Instead of utilizing relaxed patrolling routines, units are hard-wired to instantly calculate real-time vector 
+  distances to the player character upon scene initialization, maintaining direct, non-stop chase vectors 
+  until they drop into attack collision boundaries.
+
+* VECTOR DIRECTION HANDLING: Leveraged clean horizontal velocity tracking and predictive distance scales 
+  to manage enemy locomotion vectors, allowing units to turn dynamically, track targets constantly, 
+  and halt movement gracefully upon initiating an attack collision strike.
+
+-------------------------------------------------------------------------------
+2. CORE SYSTEM SCRIPT MAPPING
+-------------------------------------------------------------------------------
+* EnemyAI.cs     -> Hostile tracking state machines, relentless chase navigation, attack calculations.
+* EnemyHealth.cs  -> Projectile collision detection, impact response, runtime AI freezing.
+
+===============================================================================
+
+
